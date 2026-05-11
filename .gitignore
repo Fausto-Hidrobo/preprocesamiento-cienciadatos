@@ -1,0 +1,11 @@
+# Archivos compilados de Python
+*.pyc
+
+# Caché de Python
+_pycache_/
+
+# Configuración de VSCode
+.vscode/
+
+# Variables de entorno
+.env
